@@ -21,7 +21,7 @@ I test how AI assistants and AI agents fail: prompt injection, manipulation and 
 | --- | --- | --- |
 | Prompt and Evaluation Engineer Intern | Sum Vivas, Liverpool | Oct to Dec 2026 |
 | Information Security Intern | British Arab Commercial Bank (BACB), London | Jul to Aug 2026 |
-| AI / Health-Tech Intern | XageCare Ltd | 2025 |
+| AI / Health-Tech Intern | XageCare Ltd | Sep 2025 to Jan 2026 |
 | AI Specialist Intern | Cubic Information Systems, Cairo | Jul to Sep 2025 |
 
 **Highlights**
@@ -32,13 +32,34 @@ I test how AI assistants and AI agents fail: prompt injection, manipulation and 
 
 ## Projects
 
+**AI and security**
+
 | Project | What it shows |
 | --- | --- |
-| [phishing-detection-ml](https://github.com/adhamalmajiri/phishing-detection-ml) | Comparing ML and rule-based phishing detection |
-| [bank-churn-prediction](https://github.com/adhamalmajiri/bank-churn-prediction) | Data cleaning, logistic regression and a Flask API |
-| Agent injection defences in Arabic | Final-year research, published here after marking |
-| AI assistant evaluation case study | Adversarial testing and LLM-as-judge evaluation, coming soon |
-| DVWA web security lab | SQL injection and brute-force testing in a home lab, coming soon |
+| [ai-supply-chain-attack-analysis](https://github.com/adhamalmajiri/ai-supply-chain-attack-analysis) | How the Nx "s1ngularity" attack tried to turn AI coding assistants into recon tools, mapped to the Kill Chain and ATT&CK |
+| [phishing-detection-ml](https://github.com/adhamalmajiri/phishing-detection-ml) | TF-IDF and four ML models on 39,154 emails, tested against a rule-based baseline |
+| [bank-churn-prediction](https://github.com/adhamalmajiri/bank-churn-prediction) | Internship project: data cleaning, logistic regression and a Flask API |
+
+**Offensive security**
+
+| Project | What it shows |
+| --- | --- |
+| [pentest-three-hosts](https://github.com/adhamalmajiri/pentest-three-hosts) | Three lab hosts, three routes to root, written up as a client report |
+| [hacking-tools-review](https://github.com/adhamalmajiri/hacking-tools-review) | AD enumeration, malicious PDF triage, LFI log analysis and Struts chaining |
+| [vm-web-app-pentest](https://github.com/adhamalmajiri/vm-web-app-pentest) | From network scan to database credentials, plus DVWA practice |
+| [apt-mitre-mapping](https://github.com/adhamalmajiri/apt-mitre-mapping) | How APT29 and APT41 operate, mapped to MITRE ATT&CK with mitigations |
+
+**Defence, risk and forensics**
+
+| Project | What it shows |
+| --- | --- |
+| [php-security-audit](https://github.com/adhamalmajiri/php-security-audit) | Secure code review of a PHP app: SQL injection, XSS and password storage, with fixes |
+| [ransomware-risk-model](https://github.com/adhamalmajiri/ransomware-risk-model) | Quantitative ransomware risk model with good, OK and poor scenarios |
+| [digital-forensics-pen-drive](https://github.com/adhamalmajiri/digital-forensics-pen-drive) | Seized pen drive investigation: passwords, ciphers, EXIF and MD5 integrity |
+| [secure-authentication-design](https://github.com/adhamalmajiri/secure-authentication-design) | Designing an authentication system that is hard to get wrong |
+| [nosql-database-redesign](https://github.com/adhamalmajiri/nosql-database-redesign) | One database designed three ways: relational, MongoDB and Berkeley DB |
+
+My final-year research on Arabic-language attacks against AI agents will be published here once it has been marked.
 
 ## Toolkit
 
