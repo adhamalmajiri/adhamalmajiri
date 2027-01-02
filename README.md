@@ -6,6 +6,9 @@ Final-year BSc (Hons) Cybersecurity at Liverpool John Moores University, graduat
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adhamalmajiri-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adhamalmajiri)
 [![Portfolio](https://img.shields.io/badge/Portfolio-adham--almajiri.netlify.app-111111)](https://adham-almajiri.netlify.app)
 ![Focus](https://img.shields.io/badge/Focus-AI%20security%20%7C%20LLM%20evaluation-6f42c1)
+![Open to work](https://img.shields.io/badge/Open%20to-graduate%20roles%20and%20internships-1a7f37)
+
+[![Visit my portfolio](https://adham-almajiri.netlify.app/og/home.png)](https://adham-almajiri.netlify.app)
 
 ## What I do
 
@@ -21,13 +24,13 @@ I test how AI assistants and AI agents fail: prompt injection, manipulation and 
 | --- | --- | --- |
 | Prompt and Evaluation Engineer Intern | Sum Vivas, Liverpool | Oct to Dec 2026 |
 | Information Security Intern | British Arab Commercial Bank (BACB), London | Jul to Aug 2026 |
-| AI / Health-Tech Intern | XageCare Ltd | Sep 2025 to Jan 2026 |
+| AI / Health-Tech Intern | XageCare Ltd | Oct to Dec 2025 |
 | AI Specialist Intern | Cubic Information Systems, Cairo | Jul to Sep 2025 |
 
 **Highlights**
 
 - Built a **174-case adversarial test suite** across 32 personas and an **LLM-as-judge pipeline** that blocks a release when a critical case fails, with the judge calibrated to 86% agreement (Cohen's kappa 0.76).
-- Found platform analytics marking **6 of 9 failing conversations as "resolved"**, including **2 data leaks**.
+- Ran **80 live baseline tests** and recorded the failures for the build team to fix.
 - Supported a **vendor security assessment** at a London bank covering AI governance, data residency, pen-test transparency, breach notification and client data segregation.
 
 ## Projects
@@ -69,4 +72,6 @@ My final-year research on Arabic-language attacks against AI agents will be publ
 
 ## Let's talk
 
-Open to graduate roles, internships and AI security projects from 2027. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/adhamalmajiri).
+I'm open to graduate roles from July 2027, and to internships or part-time work before then, in cyber security, AI security, technology risk or IT. I'm based in Liverpool and happy to work in London, Manchester or the North West.
+
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/adhamalmajiri).
